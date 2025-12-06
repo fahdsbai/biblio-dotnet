@@ -1,0 +1,2 @@
+Livre;9bba01c6-b678-4d0f-81d3-8149b7560c83;Le petit Prince;Antoine de Saint-lopez;1942;96
+Magazine;a2150639-9a50-4151-88aa-71c16409cb43;science et vie ;collectif;2024;1278

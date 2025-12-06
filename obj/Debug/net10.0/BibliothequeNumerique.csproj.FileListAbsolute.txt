@@ -1,0 +1,14 @@
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\bin\Debug\net10.0\BibliothequeNumerique.exe
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\bin\Debug\net10.0\BibliothequeNumerique.deps.json
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\bin\Debug\net10.0\BibliothequeNumerique.runtimeconfig.json
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\bin\Debug\net10.0\BibliothequeNumerique.dll
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\bin\Debug\net10.0\BibliothequeNumerique.pdb
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.AssemblyInfoInputs.cache
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.AssemblyInfo.cs
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.csproj.CoreCompileInputs.cache
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.dll
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\refint\BibliothequeNumerique.dll
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.pdb
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\BibliothequeNumerique.genruntimeconfig.cache
+C:\Users\fahd\Desktop\MonProjetDotNet\BibliothequeNumerique\obj\Debug\net10.0\ref\BibliothequeNumerique.dll
